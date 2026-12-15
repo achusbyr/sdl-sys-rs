@@ -1,6 +1,6 @@
 [package]
 name = "sdl-sys-bindgen"
-version = "0.1.8+3.4.20-f00dc919ca35b9756316e86c4777392de442f9b2"
+version = "0.1.9+3.4.22-4efb4a0d95e8187a77f2574d197e6843e483c5bf"
 edition = "2024"
 description = "Alternative bindings for SDL using bindgen"
 repository = "https://github.com/achusbyr/sdl-sys-rs"

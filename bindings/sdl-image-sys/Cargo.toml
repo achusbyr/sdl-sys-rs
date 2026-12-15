@@ -1,6 +1,6 @@
 [package]
 name = "sdl-image-sys"
-version = "0.1.7+3.4.8-0891fc30428b518e7d018677bd6fa95c1a50f4c6"
+version = "0.1.8+3.4.10-9c8724d8d375b5576571ab1da7dd4ae384406308"
 edition = "2024"
 description = "Alternative bindings for SDL3_image using bindgen"
 repository = "https://github.com/achusbyr/sdl-sys-rs"
